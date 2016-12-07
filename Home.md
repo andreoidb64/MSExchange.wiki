@@ -1,3 +1,3 @@
 Welcome to the MSExchange wiki!
 
-* [MailboxAddFullAccessToGroup](https://github.com/andreoidb64/MSExchange/wiki/MailboxAddFullAccessToGroup)
+* [How to add mailbox full access to a group](https://github.com/andreoidb64/MSExchange/wiki/MailboxAddFullAccessToGroup)
